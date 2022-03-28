@@ -28,7 +28,7 @@ Current Balance
 1. current amount = Income - saving goals 
 
 
-
+# [WebPage Design](https://github.com/NafuKrypto/Expense-Tracker/wiki/Webpage-design)
 
 
 
